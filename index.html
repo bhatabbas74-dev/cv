@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abbas Ahmed Butt | Computer System Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --sidebar-bg: #1e293b;
+            --accent-blue: #38bdf8;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+            --box-hover: #2d3e54;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-dark); color: var(--text-main); display: flex; min-height: 100vh; }
+
+        /* Sidebar */
+        .sidebar { width: 350px; background-color: var(--sidebar-bg); padding: 40px 25px; position: fixed; height: 100vh; overflow-y: auto; border-right: 1px solid #334155; }
+        .profile-img { width: 160px; height: 160px; border-radius: 50%; border: 4px solid var(--accent-blue); margin: 0 auto 20px; display: block; object-fit: cover; }
+        .name-title { text-align: center; margin-bottom: 35px; }
+        .name-title h1 { font-size: 1.7rem; color: var(--accent-blue); margin-bottom: 5px; }
+        
+        /* Interactive Contact Boxes */
+        .contact-box {
+            background: rgba(56, 189, 248, 0.05);
+            border: 1px solid #334155;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: var(--text-main);
+            transition: 0.3s;
+        }
+        .contact-box:hover { background: var(--box-hover); border-color: var(--accent-blue); transform: translateY(-3px); }
+        .contact-box i { font-size: 1.2rem; color: var(--accent-blue); width: 40px; }
+        .contact-box div span { display: block; font-size: 0.75rem; color: var(--text-dim); text-transform: uppercase; }
+        .contact-box div p { font-size: 0.85rem; font-weight: 500; margin: 0; }
+
+        .skill-tag { background: #334155; padding: 6px 14px; border-radius: 6px; display: inline-block; margin: 4px; font-size: 0.8rem; border: 1px solid #475569; color: var(--accent-blue); }
+
+        /* Main Content */
+        .main-content { margin-left: 350px; padding: 60px; width: 100%; }
+        .section-h { font-size: 1.6rem; color: var(--accent-blue); margin-bottom: 25px; border-bottom: 2px solid #334155; padding-bottom: 10px; display: flex; align-items: center; }
+        .section-h i { margin-right: 12px; }
+        
+        .card-item { background: #1e293b; padding: 25px; border-radius: 15px; margin-bottom: 25px; transition: 0.3s; }
+        .card-item:hover { background: #243347; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .card-item h3 { color: var(--text-main); margin-bottom: 5px; font-size: 1.3rem; }
+        .meta { color: var(--accent-blue); font-weight: 600; font-size: 0.9rem; margin-bottom: 10px; }
+        .card-item p { color: var(--text-dim); font-size: 0.95rem; }
+        .card-item ul { margin-top: 10px; padding-left: 20px; color: var(--text-dim); font-size: 0.9rem; }
+
+        @media (max-width: 992px) {
+            body { flex-direction: column; }
+            .sidebar { width: 100%; position: relative; height: auto; border-right: none; }
+            .main-content { margin-left: 0; padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <img src="butt.jpeg" alt="Abbas Ahmed Butt" class="profile-img">
+        
+        <div class="name-title">
+            <h1>Abbas Ahmed Butt</h1>
+            <p>Computer System Engineer</p>
+        </div>
+
+        <a href="mailto:bhatabbas74@email.com" class="contact-box">
+            <i class="fas fa-envelope"></i>
+            <div><span>Email</span><p>bhatabbas74@email.com</p></div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/abbas-butt-b2850830b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="contact-box">
+            <i class="fab fa-linkedin"></i>
+            <div><span>LinkedIn</span><p>Connect Profile</p></div>
+        </a>
+
+        <a href="tel:+923498998600" class="contact-box">
+            <i class="fas fa-phone"></i>
+            <div><span>Phone</span><p>+92 349 899 8600</p></div>
+        </a>
+
+        <div style="margin-top: 30px;">
+            <h3 style="font-size: 1rem; margin-bottom: 15px; color: var(--accent-blue); text-transform: uppercase;">Technical Stack</h3>
+            <span class="skill-tag">C++ / Python</span>
+            <span class="skill-tag">Arduino / IoT</span>
+            <span class="skill-tag">Circuit Design</span>
+            <span class="skill-tag">Proteus / MATLAB</span>
+            <span class="skill-tag">HTML5 / CSS3</span>
+            <span class="skill-tag">SQL Databases</span>
+        </div>
+
+        <div style="margin-top: 30px;">
+            <h3 style="font-size: 1rem; margin-bottom: 15px; color: var(--accent-blue); text-transform: uppercase;">Languages</h3>
+            <p style="font-size: 0.85rem; color: var(--text-dim);">English (Professional)</p>
+            <p style="font-size: 0.85rem; color: var(--text-dim);">Urdu (Native)</p>
+            <p style="font-size: 0.85rem; color: var(--text-dim);">Pashto (Native)</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <section>
+            <h2 class="section-h"><i class="fas fa-user-graduate"></i> Professional Summary</h2>
+            <div class="card-item">
+                <p>Passionate **Computer System Engineering** student at UET Peshawar with a solid foundation in digital logic, embedded systems, and software engineering. Committed to developing efficient hardware-software solutions and exploring the fields of Robotics and Automation.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-h"><i class="fas fa-briefcase"></i> Experience & Training</h2>
+            <div class="card-item">
+                <h3>Internee Engineer (Training)</h3>
+                <p class="meta">Engineering Lab | 2024 - Present</p>
+                <ul>
+                    <li>Assisting in circuit troubleshooting and PCB testing.</li>
+                    <li>Developing firmware for Arduino-based automation projects.</li>
+                    <li>Documenting technical reports for university lab experiments.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-h"><i class="fas fa-code-branch"></i> Key Projects</h2>
+            
+            <div class="card-item">
+                <h3>Robotic Car (Obstacle Avoider)</h3>
+                <p class="meta">Arduino Uno | Ultrasonic | C++ Logic</p>
+                <p>Designed an autonomous robot capable of navigating through complex paths by avoiding obstacles using real-time distance calculations.</p>
+            </div>
+
+            <div class="card-item">
+                <h3>Snake Game System</h3>
+                <p class="meta">C++ | Graphics Library | OOP</p>
+                <p>Developed a desktop-based classic snake game to demonstrate mastery in Object-Oriented Programming and collision algorithms.</p>
+            </div>
+
+            <div class="card-item">
+                <h3>Smart Home Dashboard</h3>
+                <p class="meta">IoT | ESP8266 | Web Design</p>
+                <p>A web-based interface to monitor and control home appliances remotely via Wi-Fi connectivity.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-h"><i class="fas fa-university"></i> Education</h2>
+            <div class="card-item">
+                <h3>BS Computer System Engineering</h3>
+                <p class="meta">UET Peshawar | 2023 – 2027</p>
+                <p>Major Subjects: Microprocessors, DLD, Circuit Theory, and Data Structures.</p>
+            </div>
+            <div class="card-item">
+                <h3>FSc Pre-Engineering</h3>
+                <p class="meta">Model Science College,Muzaffarabad | 2021 – 2023</p>
+                <p>Completed with Grade A, focusing on Advanced Mathematics and Physics.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-h"><i class="fas fa-award"></i> Professional Skills</h2>
+            <div class="card-item">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p><strong>Soft Skills:</strong></p>
+                        <ul>
+                            <li>Problem Solving</li>
+                            <li>Team Leadership</li>
+                            <li>Technical Writing</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <p><strong>Tools:</strong></p>
+                        <ul>
+                            <li>Proteus Design Suite</li>
+                            <li>VS Code / Git</li>
+                            <li>Microsoft Office</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
